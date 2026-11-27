@@ -889,4 +889,9 @@
   <block id="13cccf82829c452d3aec19fec4f5c89c" category="paragraph">O patch P13 do Cloud Volumes ONTAP 9.16.1 já está disponível para atualização para todos os provedores de nuvem. O Console solicitará que você atualize seus sistemas existentes para esta versão de patch.</block>
   <block id="fc8e67b0bd5bbf26831e34a1066ac996" category="inline-link-macro">Veja a lista de bugs corrigidos no patch P13</block>
   <block id="bf44c877f50abe9dc5ccb90ef97cdffa" category="paragraph"><block ref="0d259c288204b1a79febc5f98a1e71dc" category="inline-link-macro-rx"></block> (NetApp site de suporte, é necessário login).</block>
+  <block id="fa8e0870998c1b390486f17e489a39a0" category="section-title">9.16.1 P16HF1 (2 de novembro de 2026)</block>
+  <block id="7e3f3848e49cea1639242c469ba3398f" category="paragraph">O patch 9.16.1 P16HF1 já está disponível para o Cloud Volumes ONTAP para todos os provedores de nuvem. Este patch é compatível com ONTAP hotfix para 9.16.1.</block>
+  <block id="8ad3eb5eca42a4379abc9f1c9a2f829a" category="paragraph">Nos seus sistemas Cloud Volumes ONTAP, o Console pode solicitar que você atualize para este hotfix. No entanto, este hotfix é compatível apenas quando a versão do agente do Console é 4.12.0 ou posterior. Se a versão do agente do Console for anterior a 4.12.0, ignore a solicitação.</block>
+  <block id="08853958e0db62fd50058fd45b355d7a" category="inline-link-macro">Agente do Console 4.12.0</block>
+  <block id="8e8b20b71032c4ee10ed609d1fc74995" category="paragraph"><block ref="8e8b20b71032c4ee10ed609d1fc74995" category="inline-link-macro-rx"></block></block>
 </blocks>
