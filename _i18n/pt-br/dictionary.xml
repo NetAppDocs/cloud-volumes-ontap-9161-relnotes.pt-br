@@ -894,4 +894,6 @@
   <block id="8ad3eb5eca42a4379abc9f1c9a2f829a" category="paragraph">Nos seus sistemas Cloud Volumes ONTAP, o Console pode solicitar que você atualize para este hotfix. No entanto, este hotfix é compatível apenas quando a versão do agente do Console é 4.12.0 ou posterior. Se a versão do agente do Console for anterior a 4.12.0, ignore a solicitação.</block>
   <block id="08853958e0db62fd50058fd45b355d7a" category="inline-link-macro">Agente do Console 4.12.0</block>
   <block id="8e8b20b71032c4ee10ed609d1fc74995" category="paragraph"><block ref="8e8b20b71032c4ee10ed609d1fc74995" category="inline-link-macro-rx"></block></block>
+  <block id="89195b1985467ba713a85973fbd0b783" category="section-title">9.16.1 P16HF2 (30 de novembro de 2026)</block>
+  <block id="bc48773ec58022d756d68d6517b508f3" category="paragraph">O patch 9.16.1 P16HF2 já está disponível para o Cloud Volumes ONTAP para todos os provedores de nuvem. Este patch é compatível com o ONTAP hotfix para 9.16.1.</block>
 </blocks>
